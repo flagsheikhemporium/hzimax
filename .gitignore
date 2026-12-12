@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# 运行时产物（不进版本库）
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# 部署时本地覆盖
+.env
+.env.local

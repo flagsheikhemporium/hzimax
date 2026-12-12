@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+services:
+  news-mcp:
+    build: .
+    image: news-mcp:latest
+    container_name: news-mcp
+    ports:
+      - "50059:50059"
+    environment:
+      PYTHONUNBUFFERED: "1"
+    restart: unless-stopped
